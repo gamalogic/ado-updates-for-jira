@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Support question (private)
+    url: mailto:support@gamait.eu
+    about: For account issues, billing, or anything you'd rather not post publicly, email us directly.
+  - name: Documentation
+    url: https://github.com/gamalogic/ado-updates-for-jira/tree/main/docs
+    about: Check the installation guide, user guide, and FAQ before opening an issue.
